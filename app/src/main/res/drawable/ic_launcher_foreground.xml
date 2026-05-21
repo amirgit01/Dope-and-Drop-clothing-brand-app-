@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Bold geometric streetwear vector design for Dope & Drop launcher icon -->
+    <!-- Large structural hexagon representing modularity and techwear -->
+    <path
+        android:pathData="M54,24 L84,41.5 L84,76.5 L54,94 L24,76.5 L24,41.5 Z"
+        android:strokeColor="#E5FF00"
+        android:strokeWidth="3.5"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Core inner stylized 'V' representing drop dynamics and streetwear angles -->
+    <path
+        android:pathData="M38,48 L54,72 L70,48"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Accent floating dots indicating smart AI connections -->
+    <path
+        android:pathData="M54,36 M54,36.5"
+        android:strokeColor="#E5FF00"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>

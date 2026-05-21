@@ -1,0 +1,6 @@
+{
+  "name": "Dope & Drop",
+  "description": "Premium AI-powered streetwear clothing brand shopping app and personal stylist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
